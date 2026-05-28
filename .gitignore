@@ -6,6 +6,7 @@
 wp-content/upgrade/
 wp-content/upgrade-temp-backup/
 wp-content/uploads/
+wp-content/plugins/
 
 # Local config and sensitive files
 wp-config.php
