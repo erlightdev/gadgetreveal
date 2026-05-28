@@ -1,0 +1,25 @@
+# WordPress core
+/wp-admin/
+/wp-includes/
+
+# Generated files
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/uploads/
+
+# Local config and sensitive files
+wp-config.php
+.env
+
+# Node, Composer, IDEs
+node_modules/
+vendor/
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Other
+.sass-cache/
